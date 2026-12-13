@@ -1,5 +1,5 @@
 // Nom du projet : ExoFonction
-// Nom du fichier : fctExoMain.cpp
+// Nom du fichier : ExoFonction.cpp
 // Nom de l'auteur : Armand Ferret
 // Date de creation : 13/12/2026
 // Resume : Programme principal de test des fonctions et mesure de performances

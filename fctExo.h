@@ -3,7 +3,9 @@
 // Nom de l'auteur : Armand Ferret
 // Date de creation : 13/12/2026
 // Resume : Declarations des fonctions du TP
-
+#include <iostream>
+#include <chrono>
+using namespace std;
 #pragma once
 
 // -------------------------------------------------------------------------
