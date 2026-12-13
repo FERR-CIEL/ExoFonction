@@ -22,6 +22,28 @@ int main(void)
     double nombreA = 0.0;
     double nombreB = 0.0;
     double resultatDivision = 0.0;
+    cout << "\n--- Test de la fonction Diviser ---" << endl;
+    cout << "Saisir le dividende : ";
+    cin >> nombreA;
+    cout << "Saisir le diviseur  : ";
+    cin >> nombreB;
+
+    // resultatDivision <- Diviser(nombreA, nombreB)
+    resultatDivision = Diviser(nombreA, nombreB);
+    cout << "Resultat de la division : " << resultatDivision << endl;
+
+    // --- Test Commit #3 : Nombre de coups dichotomique ---
+    int borneMax = 0;
+    int nbCoupsMax = 0;
+
+    // Lire borneMax
+    cout << "\n--- Test de la fonction CalculerNbCoupsDichoto ---" << endl;
+    cout << "Saisir la borne maximale du jeu de devinette (entre 0 et max) : ";
+    cin >> borneMax;
+
+    // nbCoupsMax <- CalculerNbCoupsDichoto(borneMax)
+    nbCoupsMax = CalculerNbCoupsDichoto(borneMax);
+    cout << "Nombre de coups maximum par dichotomie : " << nbCoupsMax << endl;
 
     return 0;
 }

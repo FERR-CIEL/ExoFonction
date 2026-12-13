@@ -49,8 +49,35 @@ double Diviser(double dividende, double diviseur)
     // FIN
 }
 
-// Commit #3 : Calcul du nombre de coups maximum par dichotomie
-int CalculerNbCoupsDichoto(int borneMax);
+// -------------------------------------------------------------------------
+// Commit #3 : Fonction CalculerNbCoupsDichoto
+// -------------------------------------------------------------------------
+int CalculerNbCoupsDichoto(int borneMax)
+{
+    // DEBUT
+    int nbCoups = 0;
+    int valeurCourante = borneMax;
+
+    // Cas particulier si borneMax <= 0 (une seule valeur possible : 0)
+    if (borneMax <= 0)
+    {
+        return 1;
+    }
+
+    // Tant que (valeurCourante > 0) Faire
+    while (valeurCourante > 0)
+    {
+        // Diviser l'intervalle de recherche par 2
+        valeurCourante = valeurCourante / 2;
+        // nbCoups <- nbCoups + 1
+        nbCoups++;
+    }
+    // Fin Tant que
+
+    // Retourner nbCoups
+    return nbCoups;
+    // FIN
+}
 
 // Commit #4 (Supplement) : Comparatif logarithme vs boucle
 int CalculerNbCoupsDichotoLog(int borneMax);
