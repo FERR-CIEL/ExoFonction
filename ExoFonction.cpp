@@ -22,3 +22,30 @@ void AfficherMessageAcceuil(void)
     cout << "===============================================" << endl;
     // FIN
 }
+
+// -------------------------------------------------------------------------
+// Commit #2 : Fonction Diviser
+// -------------------------------------------------------------------------
+double Diviser(double dividende, double diviseur)
+{
+    // DEBUT
+    double quotient = 0.0;
+
+    // Si (diviseur != 0) Alors
+    if (diviseur != 0.0)
+    {
+        // quotient <- dividende / diviseur
+        quotient = dividende / diviseur;
+    }
+    // Sinon
+    else
+    {
+        // Afficher un message d'erreur
+        cout << "Erreur : division par zero impossible !" << endl;
+    }
+    // Fin Si
+
+    // Retourner quotient
+    return quotient;
+    // FIN
+}
